@@ -35,6 +35,14 @@ def main():
 
     run("generate_prompt.py")
 
+    input(
+    "\n請將 reports/exchange_prompt.md 貼到 ChatGPT，\n"
+    "並將回覆存成 reports/exchange_report.md。\n"
+    "完成後按 Enter 繼續..."
+    )
+
+    run("export_pdf.py")
+
     print()
     print("=" * 60)
     print("全部完成！")
